@@ -1,3 +1,5 @@
+![AetherUX](https://github.com/user-attachments/assets/4a0d466f-7976-4ea6-b7c2-b168abf9f271)
+
 AetherUX Core is the institutional-grade identity layer used to power secure AI agents like AetherVoice (Winner's track entry for #ElevenHacks).
 
 AetherUX Core is the institutional-grade identity layer. Reference Implementation: See AetherVoice for our #ElevenHacks award-track entry
