@@ -1,6 +1,6 @@
 AetherUX Core is the institutional-grade identity layer used to power secure AI agents like AetherVoice (Winner's track entry for #ElevenHacks).
 
-AetherVoice is a hardware-anchored biometric agent application that uses the AetherUX Protocol (link to your core repo) to create a secure, 'Invisible' voice interface.
+AetherUX Core is the institutional-grade identity layer. Reference Implementation: See AetherVoice for our #ElevenHacks award-track entry
 
 AetherUX Protocol
 The Universal "Invisible UX" Orchestration Layer for the Multi-Chain Future
