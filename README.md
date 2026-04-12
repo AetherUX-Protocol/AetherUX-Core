@@ -1,3 +1,5 @@
+AetherVoice is a hardware-anchored biometric agent application that uses the AetherUX Protocol (link to your core repo) to create a secure, 'Invisible' voice interface.
+
 AetherUX Protocol
 The Universal "Invisible UX" Orchestration Layer for the Multi-Chain Future
 Introduction
