@@ -1,3 +1,6 @@
+![AetherVoice](https://github.com/user-attachments/assets/7b5e8a3b-47e6-490b-a34e-42d477f86807)
+
+
 # AetherVoice — The Biometric Voice Enclave 🐺
 
 **AetherVoice** is a hardware-anchored biometric agent application built for the 2026 agentic economy. It bridges high-fidelity Voice AI with institutional-grade hardware security to create "Invisible" Web3 onboarding.
